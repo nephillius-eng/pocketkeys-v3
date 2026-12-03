@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<JUCERPROJECT name="PocketKeys" projectType="guiapp" bundleIdentifier="com.pocketkeys.midi"
+              version="3.0.0" companyName="PocketKeys" companyCopyright="PocketKeys"
+              id="PkV3aa" useAppConfig="0" addUsingNamespaceToJuceHeader="0"
+              jucerFormatVersion="1" cppLanguageStandard="17" defines="JUCE_WEB_BROWSER=0&#10;JUCE_USE_CURL=0">
+  <MAINGROUP id="PkMain" name="PocketKeys">
+    <GROUP id="PkSrc01" name="Source">
+      <FILE id="PkMainC" name="Main.cpp" compile="1" resource="0" file="Source/Main.cpp"/>
+      <FILE id="PkMidiL" name="MidiLink.h" compile="0" resource="0" file="Source/MidiLink.h"/>
+      <GROUP id="PkEng01" name="engine">
+        <FILE id="PkSBh" name="SampleBank.h" compile="0" resource="0" file="Source/engine/SampleBank.h"/>
+        <FILE id="PkSBc" name="SampleBank.cpp" compile="1" resource="0" file="Source/engine/SampleBank.cpp"/>
+        <FILE id="PkSEh" name="SamplerEngine.h" compile="0" resource="0" file="Source/engine/SamplerEngine.h"/>
+        <FILE id="PkSEc" name="SamplerEngine.cpp" compile="1" resource="0"
+              file="Source/engine/SamplerEngine.cpp"/>
+      </GROUP>
+    </GROUP>
+    <GROUP id="PkRes01" name="Resources">
+      <FILE id="PkBank" name="pocketkeys.pkbank" compile="0" resource="1"
+            file="Resources/pocketkeys.pkbank"/>
+    </GROUP>
+  </MAINGROUP>
+  <EXPORTFORMATS>
+    <ANDROIDSTUDIO targetFolder="Builds/Android" androidMinimumSDK="24" androidTargetSDK="35"
+                   androidVersionCode="100" androidScreenOrientation="landscape" androidTheme="@android:style/Theme.NoTitleBar.Fullscreen"
+                   androidBluetoothScanNeeded="1" androidBluetoothConnectNeeded="1">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug" headerPath="../../../core" recommendedWarnings="LLVM"/>
+        <CONFIGURATION isDebug="0" name="Release" headerPath="../../../core" optimisation="3"
+                       recommendedWarnings="LLVM"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_core" path="../third_party/JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="../third_party/JUCE/modules"/>
+        <MODULEPATH id="juce_data_structures" path="../third_party/JUCE/modules"/>
+        <MODULEPATH id="juce_graphics" path="../third_party/JUCE/modules"/>
+        <MODULEPATH id="juce_gui_basics" path="../third_party/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_basics" path="../third_party/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_devices" path="../third_party/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_formats" path="../third_party/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors" path="../third_party/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_utils" path="../third_party/JUCE/modules"/>
+        <MODULEPATH id="juce_gui_extra" path="../third_party/JUCE/modules"/>
+        <MODULEPATH id="juce_dsp" path="../third_party/JUCE/modules"/>
+      </MODULEPATHS>
+    </ANDROIDSTUDIO>
+  </EXPORTFORMATS>
+  <MODULES>
+    <MODULE id="juce_audio_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_devices" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_formats" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_processors" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_utils" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_core" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_dsp" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_events" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_graphics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_gui_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_gui_extra" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+  </MODULES>
+  <JUCEOPTIONS JUCE_USE_ANDROID_OBOE="1" JUCE_USE_MP3AUDIOFORMAT="1" JUCE_STRICT_REFCOUNTEDPOINTER="1"/>
+</JUCERPROJECT>

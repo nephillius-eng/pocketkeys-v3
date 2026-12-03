@@ -1,0 +1,14 @@
+build/
+tests/out/
+third_party/JUCE/
+app/Builds/Android/.gradle/
+app/Builds/Android/app/build/
+app/Builds/Android/app/.cxx/
+app/Builds/Android/local.properties
+app/Builds/Android/build/
+*.apk
+*.idsig
+*.jks
+*.keystore
+password.txt
+.DS_Store
